@@ -1,0 +1,27 @@
+# Simulator and build files
+ns-3.49/
+build/
+cmake-cache/
+*.tar.bz2
+*.o
+*.exe
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# Temporary files
+*.bak
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+
+# Compressed archives
+*.zip
+
+# Sensitive files
+.env
+*.pem
+*.key

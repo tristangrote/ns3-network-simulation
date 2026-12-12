@@ -1,0 +1,98 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+
+===== NETWORK CONFIGURATION =====
+Total nodes: 8
+WAN bandwidth: 5Mbps
+WAN delay: 10 ms
+WAN queue disc: FIFO (100 packets per direction)
+WAN device queue: DropTail (1 packet per direction)
+TCP algorithm: CUBIC
+Trial: 3
+Drain period: 60.000000 s
+
+Office LAN:
+PC 1: 192.168.1.1
+PC 2: 192.168.1.2
+PC 3: 192.168.1.3
+PC 4: 192.168.1.4
+Office Router: 192.168.1.5
+WAN: 10.0.0.1 -> 10.0.0.2
+Remote Router: 192.168.2.1
+TCP Server: 192.168.2.2
+UDP Server: 192.168.2.3
+
+===== TRAFFIC CONFIGURATION =====
+UDP payload rate per client: 1Mbps
+Measurement window: 1.000000 to 30.000000 s
+PC 1 (TCP) -> 192.168.2.2:5001, starts at 1.145057 s
+PC 2 (TCP) -> 192.168.2.2:5002, starts at 1.084539 s
+PC 3 (UDP) -> 192.168.2.3:5003, starts at 1.061715 s
+PC 4 (UDP) -> 192.168.2.3:5004, starts at 1.029172 s
+
+===== RUNNING SIMULATION =====
+
+===== PER-FLOW PERFORMANCE =====
+
+PC 1 (TCP)
+IP packets transmitted: 8556
+IP packets received: 8511
+IP packets not received by simulation end: 45
+Average IP delay: 112.783814 ms
+Average IP jitter: 1.288295 ms
+Payload bytes at 30 s: 4430040
+Payload bytes after drain: 4560000
+Application goodput: 1.222080 Mbps
+Last IP packet arrival: 30.429788 s
+
+PC 2 (TCP)
+IP packets transmitted: 10266
+IP packets received: 10069
+IP packets not received by simulation end: 197
+Average IP delay: 111.651656 ms
+Average IP jitter: 1.222519 ms
+Payload bytes at 30 s: 5267808
+Payload bytes after drain: 5395000
+Application goodput: 1.453188 Mbps
+Last IP packet arrival: 30.521231 s
+
+PC 3 (UDP)
+IP packets transmitted: 3617
+IP packets received: 3592
+IP packets not received by simulation end: 25
+UDP delivery ratio: 99.308819%
+UDP loss rate: 0.691181%
+Average IP delay: 114.285725 ms
+Average IP jitter: 1.017806 ms
+Payload bytes at 30 s: 3577000
+Payload bytes after drain: 3592000
+Application goodput: 0.986759 Mbps
+Last IP packet arrival: 30.114945 s
+
+PC 4 (UDP)
+IP packets transmitted: 3621
+IP packets received: 3606
+IP packets not received by simulation end: 15
+UDP delivery ratio: 99.585750%
+UDP loss rate: 0.414250%
+Average IP delay: 112.755676 ms
+Average IP jitter: 1.017552 ms
+Payload bytes at 30 s: 3591000
+Payload bytes after drain: 3606000
+Application goodput: 0.990621 Mbps
+Last IP packet arrival: 30.113297 s
+
+===== AGGREGATE PERFORMANCE =====
+Total TCP goodput: 2.675268 Mbps
+Total UDP goodput: 1.977379 Mbps
+Total application goodput: 4.652648 Mbps
+Payload efficiency: 93.052954%
+Aggregate UDP delivery ratio: 99.447361%
+Aggregate UDP loss rate: 0.552639%
+
+===== DRAIN CHECK =====
+Office -> Remote: FIFO=0, device queue=0
+Remote -> Office: FIFO=0, device queue=0
+
+CSV appended: ../results/raw_results.csv
+===== SIMULATION COMPLETE =====
